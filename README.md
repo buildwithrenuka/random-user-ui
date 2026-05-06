@@ -1,5 +1,7 @@
 # Random Users UI
 
+Deployment link-https://random-user-ui-eosin.vercel.app/
+
 A simple web application that fetches and displays random users in a clean, responsive card layout.
 
 ## 🎯 Features
